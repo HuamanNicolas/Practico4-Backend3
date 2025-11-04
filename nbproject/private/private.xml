@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project-private xmlns="http://www.netbeans.org/ns/project-private/1">
+    <editor-bookmarks xmlns="http://www.netbeans.org/ns/editor-bookmarks/2" lastBookmarkId="0"/>
+    <open-files xmlns="http://www.netbeans.org/ns/projectui-open-files/2">
+        <group>
+            <file>file:/C:/Users/User/Documents/NetBeansProjects/AppAlumno/web/index.jsp</file>
+            <file>file:/C:/Users/User/Documents/NetBeansProjects/AppAlumno/src/conf/persistence.xml</file>
+            <file>file:/C:/Users/User/Documents/NetBeansProjects/AppAlumno/src/java/entidades/Materia.java</file>
+            <file>file:/C:/Users/User/Documents/NetBeansProjects/AppAlumno/src/java/entidades/Docente.java</file>
+            <file>file:/C:/Users/User/Documents/NetBeansProjects/AppAlumno/src/java/negocio/DocenteFacade.java</file>
+            <file>file:/C:/Users/User/Documents/NetBeansProjects/AppAlumno/src/java/web/ControladorPrincipal.java</file>
+            <file>file:/C:/Users/User/Documents/NetBeansProjects/AppAlumno/web/carreras.jsp</file>
+            <file>file:/C:/Users/User/Documents/NetBeansProjects/AppAlumno/web/alumnos.jsp</file>
+            <file>file:/C:/Users/User/Documents/NetBeansProjects/AppAlumno/web/materias.jsp</file>
+            <file>file:/C:/Users/User/Documents/NetBeansProjects/AppAlumno/src/java/web/AlumnoServlet.java</file>
+            <file>file:/C:/Users/User/Documents/NetBeansProjects/AppAlumno/src/java/negocio/CarreraFacade.java</file>
+            <file>file:/C:/Users/User/Documents/NetBeansProjects/AppAlumno/web/alumnoForm.jsp</file>
+        </group>
+    </open-files>
+</project-private>
